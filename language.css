@@ -25,7 +25,7 @@
 /* Korean navigation, illustration labels and dated notices */
 .fee-shortcut{padding:0}
 .fee-shortcut .wrap{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
-.fee-shortcut a{font-size:.92rem;display:inline-flex;gap:.5rem;align-items:center;min-height:40px;color:#105949;font-weight:700}
+.fee-shortcut a{font-size:.92rem;display:inline-flex;gap:.5rem;align-items:center;min-height:44px;color:#105949;font-weight:700}
 .fee-shortcut a:hover{text-decoration:underline}
 .fee-shortcut a span{font-size:1.3rem}
 .hero-image{position:relative;width:100%}
@@ -57,7 +57,7 @@
 }
 @media (max-width:760px){
  .fee-shortcut p span{display:none}
- .fee-shortcut a{min-height:42px;font-size:.84rem;gap:.3rem}
+ .fee-shortcut a{min-height:44px;font-size:.84rem;gap:.3rem}
  .hero-image{width:80%;max-width:334px;margin:.6rem auto .55rem}
  .hero-image .heroart{width:100%;margin:0}
  .hero-image figcaption{font-size:.68rem;bottom:-3px;right:-.9rem}
@@ -70,6 +70,29 @@
  .pilot-date time{font-size:.95rem}
  .start-date{display:block;margin:3px 0 0}
 }
+/* Shared clinic and visit menus */
+@media(min-width:981px){
+ #nav>ul{gap:clamp(1rem,calc(5.4vw - 2.35rem),2.25rem)}
+}
+@media(min-width:981px) and (max-width:1240px){
+ .header .top{gap:1rem}
+ .header .oreum-tools{gap:.82rem}
+ .oreum-tools .headtel{padding-inline:1rem}
+}
+@media(min-width:981px) and (max-width:1090px){
+ .header .top{gap:.75rem}
+ .oreum-tools .headtel{padding-inline:.72rem}
+}
+@media(max-width:980px){
+ .navopen #nav{max-height:calc(100dvh - var(--head) - 44px);padding-bottom:env(safe-area-inset-bottom)}
+ .mobile-extra{padding-block:1.1rem 1.5rem}
+}
+@media(max-width:374px){
+ .subtabs[aria-label="방문 안내 하위 메뉴"]{display:grid;grid-template-columns:1fr 1fr;gap:.25rem .45rem;text-align:center}
+ .subtabs[aria-label="방문 안내 하위 메뉴"] a{display:flex;align-items:center;justify-content:center;min-height:44px}
+}
+.mobile-hours{display:none}
+@media(max-width:760px){.mobile-hours{display:inline}}
 /* Draft fee schedule */
 .fee-body{max-width:980px;margin:auto}
 .fee-heading{white-space:nowrap}
