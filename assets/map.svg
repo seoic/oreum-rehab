@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 370">
+<rect width="480" height="370" fill="#f2f5ee"/>
+<g fill="#e3ebdf"><rect x="18" y="25" width="92" height="98" rx="8"/><rect x="160" y="15" width="125" height="115" rx="8"/><rect x="344" y="15" width="118" height="115" rx="8"/><rect x="352" y="215" width="110" height="100" rx="8"/><rect x="20" y="222" width="75" height="115" rx="8"/></g>
+<path d="M0 170H480M128 0v370M312 0v370" stroke="white" stroke-width="33" fill="none"/>
+<path d="M0 170H480" stroke="#ef9e24" stroke-width="6"/>
+<g font-family="Pretendard, Noto Sans CJK KR, Malgun Gothic, sans-serif" font-weight="600" font-size="16" fill="#52675d" text-anchor="middle">
+<text x="220" y="73">수성시장</text><text x="47" y="151">명덕로</text><text x="422" y="151">호텔 라온제나</text>
+<text x="410" y="259">수성시장</text><text x="410" y="282">네거리</text>
+<rect x="142" y="148" width="152" height="44" rx="22" fill="#e7911e"/>
+<circle cx="165" cy="170" r="14" fill="white"/><text x="165" y="176" fill="#b26a07" font-size="17" font-weight="bold">3</text>
+<text x="230" y="177" font-size="19" fill="white" font-weight="bold">수성시장역</text>
+<text x="218" y="216" font-size="16" fill="#8f5a16">2번 출구</text>
+<path d="M218 282c-4-6-23-24-23-37a23 23 0 1 1 46 0c0 13-19 31-23 37z" fill="#177665"/><circle cx="218" cy="245" r="8" fill="white"/>
+<rect x="97" y="286" width="242" height="63" rx="14" fill="#116b5b"/><text x="218" y="312" font-size="20" font-weight="700" fill="white">오름재활의학과의원</text><text x="218" y="335" font-size="15" fill="white">뉴턴수성빌딩 3층 · 7층</text></g></svg>
